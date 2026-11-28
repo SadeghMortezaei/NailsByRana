@@ -120,11 +120,11 @@
             display: block;
         }
 
-        @media (max-width: 768px) {
-            .heading {
-                font-size: 2rem;
-            }
+        @media (max-width: 380px) {
+        .price-list-card {
+            padding: 0.4rem;
         }
+    }
     </style>
 
     <!-- Structured Data -->
@@ -361,9 +361,41 @@
 <!-- Pricing -->
 <section id="pricing" class="bg-light">
     <div class="container">
-        <h2 class="heading text-center fade-in">Unsere Preise</h2>
-        <div class="text-center fade-in">
-            <img src="images/PriceList2027.jpg" class="img-fluid rounded shadow" alt="Preisliste Nagelstudio Kassel - Maniküre, Pediküre, Gel-Nägel" style="max-width: 800px;">
+
+        <h2 class="heading text-center fade-in">
+            Unsere Preise
+        </h2>
+
+        <div class="pricing-grid">
+
+            <!-- Nagel-Preisliste -->
+            <div class="price-list-card fade-in">
+                <a href="images/PriceList2027.jpg"
+                   target="_blank"
+                   rel="noopener">
+                    <img src="images/PriceList2027.jpg"
+                         alt="Preisliste Nageldesign 2027"
+                         loading="lazy">
+                </a>
+                <p class="price-list-hint">
+                    Zum Vergrößern antippen
+                </p>
+            </div>
+
+            <!-- Hautbehandlungen -->
+            <div class="price-list-card fade-in">
+                <a href="images/PriceListHaut2027.jpg"
+                   target="_blank"
+                   rel="noopener">
+                    <img src="images/PriceListHaut2027.jpg"
+                         alt="Preisliste Hautbehandlungen 2027"
+                         loading="lazy">
+                </a>
+                <p class="price-list-hint">
+                    Zum Vergrößern antippen
+                </p>
+            </div>
+
         </div>
     </div>
 </section>
