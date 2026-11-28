@@ -542,7 +542,9 @@
 <!-- Footer -->
 <footer class="bg-light py-4 text-center">
     <div class="container">
-        <p class="mb-2">© 2024 <a href="#home" class="text-dark text-decoration-none">Nails By Rana</a> - Nagelstudio Kassel. Alle Rechte vorbehalten.</p>
+        <p class="mb-2">© <span id="currentYear"></span>
+<a href="#home" class="text-dark text-decoration-none">Nails By Rana</a>
+- Nagelstudio Kassel. Alle Rechte vorbehalten.</p>
         <p class="mb-2">Design: <a href="https://github.com/SadeghMortezaei" class="text-dark text-decoration-none" target="_blank" rel="noopener">Armin</a></p>
         <p class="mb-0"><a href="impressum/impressum.pdf" class="text-dark text-decoration-none">Impressum</a> | <a href="#" class="text-dark text-decoration-none">Datenschutz</a></p>
     </div>
@@ -601,6 +603,10 @@ document.querySelectorAll('#navbarNav .nav-link').forEach(link => {
         bsCollapse.hide();
     });
 });
+
+// Automatisches aktuelles Jahr
+document.getElementById('currentYear').textContent =
+    new Date().getFullYear();
 </script>
 </body>
 </html>
