@@ -590,6 +590,17 @@
             }
         });
     });
+
+    // Hamburger-Menü nach Klick automatisch schließen
+document.querySelectorAll('#navbarNav .nav-link').forEach(link => {
+    link.addEventListener('click', function () {
+        const navbar = document.getElementById('navbarNav');
+
+        const bsCollapse = bootstrap.Collapse.getOrCreateInstance(navbar);
+
+        bsCollapse.hide();
+    });
+});
 </script>
 </body>
 </html>
