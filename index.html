@@ -120,11 +120,90 @@
             display: block;
         }
 
-        @media (max-width: 380px) {
-        .price-list-card {
-            padding: 0.4rem;
+        /* Responsive Preislisten */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 2rem;
+            align-items: start;
         }
-    }
+
+        .price-list-card {
+            min-width: 0;
+            padding: 1rem;
+            background: #fff;
+            border: 1px solid rgba(90, 78, 66, 0.12);
+            border-radius: 1rem;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+
+        .price-list-card a {
+            display: block;
+        }
+
+        .price-list-card img {
+            display: block;
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            margin: 0 auto;
+            border-radius: 0.5rem;
+        }
+
+        .price-list-hint {
+            margin: 0.75rem 0 0;
+            color: #75695e;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .heading {
+                font-size: 2rem;
+                margin-bottom: 1.5rem;
+            }
+
+            #pricing {
+                padding: 2.5rem 0;
+            }
+
+            #pricing .container {
+                padding-left: 1rem;
+                padding-right: 1rem;
+            }
+
+            .pricing-grid {
+                grid-template-columns: 1fr;
+                gap: 1.25rem;
+            }
+
+            .price-list-card {
+                padding: 0.65rem;
+                border-radius: 0.75rem;
+            }
+
+            .price-list-card img {
+                width: 100%;
+                height: auto;
+                object-fit: contain;
+            }
+
+            .price-list-hint {
+                font-size: 0.82rem;
+                margin-top: 0.5rem;
+            }
+        }
+
+        @media (max-width: 380px) {
+            #pricing .container {
+                padding-left: 0.75rem;
+                padding-right: 0.75rem;
+            }
+
+            .price-list-card {
+                padding: 0.4rem;
+            }
+        }
     </style>
 
     <!-- Structured Data -->
@@ -361,41 +440,27 @@
 <!-- Pricing -->
 <section id="pricing" class="bg-light">
     <div class="container">
-
-        <h2 class="heading text-center fade-in">
-            Unsere Preise
-        </h2>
-
+        <h2 class="heading text-center fade-in">Unsere Preise</h2>
         <div class="pricing-grid">
-
-            <!-- Nagel-Preisliste -->
             <div class="price-list-card fade-in">
-                <a href="images/PriceList2027.jpg"
-                   target="_blank"
-                   rel="noopener">
+                <a href="images/PriceList2027.jpg" target="_blank" rel="noopener"
+                   aria-label="Nagel-Preisliste in voller Größe öffnen">
                     <img src="images/PriceList2027.jpg"
-                         alt="Preisliste Nageldesign 2027"
+                         alt="Preisliste 2027 für Nageldesign und Nagelpflege"
                          loading="lazy">
                 </a>
-                <p class="price-list-hint">
-                    Zum Vergrößern antippen
-                </p>
+                <p class="price-list-hint">Zum Vergrößern antippen</p>
             </div>
 
-            <!-- Hautbehandlungen -->
             <div class="price-list-card fade-in">
-                <a href="images/PriceListHaut2027.jpg"
-                   target="_blank"
-                   rel="noopener">
+                <a href="images/PriceListHaut2027.jpg" target="_blank" rel="noopener"
+                   aria-label="Preisliste für Hautbehandlungen in voller Größe öffnen">
                     <img src="images/PriceListHaut2027.jpg"
-                         alt="Preisliste Hautbehandlungen 2027"
+                         alt="Preisliste 2027 für kosmetische Hautbehandlungen"
                          loading="lazy">
                 </a>
-                <p class="price-list-hint">
-                    Zum Vergrößern antippen
-                </p>
+                <p class="price-list-hint">Zum Vergrößern antippen</p>
             </div>
-
         </div>
     </div>
 </section>
